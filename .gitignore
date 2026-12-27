@@ -11,5 +11,6 @@ datasets/pcb-defect-dataset/val/images/.gitkeep
 datasets/pcb-defect-dataset/val/labels/.gitkeep
 datasets/pcb-defect-dataset/test/images/.gitkeep
 datasets/pcb-defect-dataset/test/labels/.gitkeep
+models/.gitkeep
 
 results/**/tensorboard/
